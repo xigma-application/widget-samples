@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "jsx": "react",
+    "jsxFactory": "xigma.widget.h",
+    "jsxFragmentFactory": "xigma.widget.Fragment",
+    "target": "es6",
+    "lib": ["es6"],
+    "strict": true,
+    "typeRoots": ["../node_modules/@xigma"]
+  }
+}
