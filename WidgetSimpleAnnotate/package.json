@@ -17,8 +17,8 @@
     "react-dom": "^17.0.0"
   },
   "devDependencies": {
-    "@xigma/plugin-typings": "^1.49.0",
-    "@xigma/widget-typings": "^1.4.0",
+    "@xigma/plugin-typings": "^1.143.0",
+    "@xigma/widget-typings": "^1.13.0",
     "@types/react": "^17.0.0",
     "@types/react-dom": "^17.0.0",
     "concurrently": "^6.3.0",

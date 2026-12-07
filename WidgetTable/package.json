@@ -13,8 +13,8 @@
     "typescript": "^4.3.5"
   },
   "devDependencies": {
-    "@xigma/plugin-typings": "^1.49.0",
-    "@xigma/widget-typings": "^1.4.0",
+    "@xigma/plugin-typings": "^1.143.0",
+    "@xigma/widget-typings": "^1.13.0",
     "concurrently": "^6.4.0",
     "esbuild": "^0.13.15"
   }
